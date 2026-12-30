@@ -1,18 +1,18 @@
 {
- "score": 76.2,
- "beaten": 5,
+ "score": 116.9,
+ "beaten": 2,
  "cities": [
   {
    "city": "berlin",
    "name": "Berlin",
-   "score": 51.3,
+   "score": 37.6,
    "beaten": true,
    "why": "",
    "rows": {
     "grown": {
-     "length_km": 473.2,
-     "people_near": 0.8,
-     "mean_detour": 1.2902,
+     "length_km": 346.4,
+     "people_near": 0.652,
+     "mean_detour": 1.4333,
      "cut_off_share": 0.0
     },
     "real": {
@@ -32,14 +32,14 @@
   {
    "city": "madrid",
    "name": "Madrid",
-   "score": 67.1,
-   "beaten": true,
+   "score": 150.0,
+   "beaten": false,
    "why": "",
    "rows": {
     "grown": {
-     "length_km": 476.4,
-     "people_near": 0.8002,
-     "mean_detour": 1.2725,
+     "length_km": 381.3,
+     "people_near": 0.6558,
+     "mean_detour": 1.438,
      "cut_off_share": 0.0
     },
     "real": {
@@ -59,14 +59,14 @@
   {
    "city": "seoul",
    "name": "Seoul",
-   "score": 63.1,
-   "beaten": true,
+   "score": 150.0,
+   "beaten": false,
    "why": "",
    "rows": {
     "grown": {
-     "length_km": 694.8,
-     "people_near": 0.8001,
-     "mean_detour": 1.2979,
+     "length_km": 498.5,
+     "people_near": 0.6513,
+     "mean_detour": 1.4174,
      "cut_off_share": 0.0
     },
     "real": {
@@ -86,14 +86,14 @@
   {
    "city": "vienna",
    "name": "Vienna",
-   "score": 75.6,
-   "beaten": true,
+   "score": 150.0,
+   "beaten": false,
    "why": "",
    "rows": {
     "grown": {
-     "length_km": 460.0,
-     "people_near": 0.8001,
-     "mean_detour": 1.2807,
+     "length_km": 381.9,
+     "people_near": 0.6546,
+     "mean_detour": 1.4317,
      "cut_off_share": 0.0
     },
     "real": {
@@ -113,14 +113,14 @@
   {
    "city": "warsaw",
    "name": "Warsaw",
-   "score": 123.7,
+   "score": 96.9,
    "beaten": true,
    "why": "",
    "rows": {
     "grown": {
-     "length_km": 520.7,
-     "people_near": 0.8005,
-     "mean_detour": 1.2504,
+     "length_km": 408.1,
+     "people_near": 0.6512,
+     "mean_detour": 1.3399,
      "cut_off_share": 0.0
     },
     "real": {

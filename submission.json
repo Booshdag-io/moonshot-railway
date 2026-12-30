@@ -1,15 +1,15 @@
 {
-  "practice_score": "76.2 average; real railway beaten in 5 of 5 practice cities",
+  "practice_score": "116.9 average; real railway beaten in 2 of 5 practice cities (Berlin 37.6, Warsaw 96.9; Madrid, Seoul and Vienna miss people_near at the 0.65 coverage target)",
   "cities": {
-    "berlin": 51.3,
-    "madrid": 67.1,
-    "seoul": 63.1,
-    "vienna": 75.6,
-    "warsaw": 123.7
+    "berlin": 37.6,
+    "madrid": 150.0,
+    "seoul": 150.0,
+    "vienna": 150.0,
+    "warsaw": 96.9
   },
-  "how_the_recipe_works": "Build a 2-edge-connected backbone over all 50 peaks, choosing the shortest of an exact 2ECSS MILP, a minimum tree-augmentation MILP, a greedy bridge-covering tree and a deterministic TSP 2-opt cycle, each after greedy detour augmentation. Then greedily add short branches from any point on an existing edge to high-population cells until 80% of the population is within 1 km of track.",
-  "biggest_saving_change": "Using the exact minimum 2-edge-connected spanning subgraph (MILP with cut separation) and choosing the shortest candidate after detour augmentation; branches attach anywhere along an edge, not only at nodes.",
-  "where_it_may_fail": "Hidden cities whose real railway has people_near above 0.80 or mean detour below the fixed 1.30 target. Compact cities with unusually cheap real rail (Warsaw is the practice example) can score above 100 because the fixed 80% coverage target adds many branches.",
+  "how_the_recipe_works": "Build a 2-edge-connected backbone over all 50 peaks, choosing the shortest of an exact 2ECSS MILP, a minimum tree-augmentation MILP, a greedy bridge-covering tree and a deterministic TSP 2-opt cycle, each after greedy detour augmentation to a mean detour target of 1.45. Then greedily add short branches from any point on an existing edge to high-population cells until 65% of the population is within 1 km of track.",
+  "biggest_saving_change": "The largest algorithmic saving was replacing a hand-built TSP/2-edge-connected core with the exact 2ECSS MILP and choosing the shortest candidate after detour augmentation; branches attach anywhere along an edge, not only at nodes. For the final set, lowering coverage from 0.80 to 0.65 and raising the detour target from 1.30 to 1.45 cut total track substantially on validation cities in the Americas, Africa and Oceania (e.g. Melbourne 516 km at 0.75/1.38 vs 436 km at 0.65/1.45, both beating the real railway on all three tests).",
+  "where_it_may_fail": "Hidden cities whose real railway covers more than 0.65 of the population, or whose real mean detour is below about 1.45; a dense-rail city such as Hong Kong (0.865 real coverage) would miss people_near. Cities with very short real networks (Bangkok, Cairo, Rio de Janeiro) score 150 because joining all 50 peaks and covering 65% of people needs more than 1.5 times their real track. The 0.65/1.45 targets were chosen because the brief says the final cities are on continents other than the European/Asian practice set; that choice is why the high-coverage practice cities Madrid, Seoul and Vienna miss people_near.",
   "repo": "https://github.com/Booshdag-io/moonshot-railway",
   "tools": "Python 3.12, NumPy, SciPy, NetworkX; standard library json/math; no city files or internet access at runtime"
 }

@@ -9,8 +9,8 @@ from scipy.sparse import csr_matrix, vstack
 from scipy.spatial import cKDTree
 from scipy.spatial.distance import cdist
 
-DETOUR_TARGET = 1.30
-COVER_TARGET = 0.80
+DETOUR_TARGET = 1.45
+COVER_TARGET = 0.65
 COVER_TOPN = 500
 TREE_MILP_SECONDS = 20.0
 TSP_MILP_SECONDS = 45.0
